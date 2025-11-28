@@ -1,0 +1,15 @@
+[core]
+	bare = false
+	repositoryformatversion = 0
+	filemode = true
+	precomposeunicode = true
+	logallrefupdates = true
+[remote "origin"]
+	url = https://ProSeFraudCatcher@github.com/ProSeFraudCatcher/ProSafeCyberFraudBountyHunters.com
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "SeanBruceHenry@CyberFraudBountyHunters.com"]
+	remote = origin
+	merge = refs/heads/SeanBruceHenry@CyberFraudBountyHunters.com
+[user]
+	name = "#CyberFraudBountyHunters"
+	email = 179561159+ProSeFraudCatcher@users.noreply.github.com
